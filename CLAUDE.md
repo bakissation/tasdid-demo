@@ -25,7 +25,7 @@ Trunk-based on `main` (protected). Conventional Commits for hygiene, **no** sema
 
 ## Family deps
 
-`@bakissation/satim` ^2 · `tasdid` ^1.3 (needs `PaymentResult.satim.respCodeDesc`) · `tasdid-adapters` ^1.2 · `dinar` ^1.1 · `satim-testing` ^1.2 (dev, needs the decline-reason passthrough) · `ioredis`.
+`@bakissation/satim` ^3 · `tasdid` ^2 · `tasdid-adapters` ^2 · `dinar` ^2 (one copy across the family) · `satim-testing` ^2 (dev, needs the decline-reason passthrough) · `ioredis`.
 
 ## Commands
 
